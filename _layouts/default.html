@@ -4,7 +4,8 @@
 {% include head.html %}
 
 <!-- hack iOS CSS :active style -->
-<body ontouchstart="">
+{% assign header_image = page.header-img | default: site.header-img %}
+<body ontouchstart=""{% if header_image == 'img/bg.png' and page.layout != 'post' %} class="sage-banner"{% endif %}>
 
     {% include nav.html %}
     {% include search.html %}

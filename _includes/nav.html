@@ -73,10 +73,21 @@
         /* phones: sub-items listed under "Publications", indented and lighter */
         .navbar-custom .nav .nav-dropdown-menu li a {
             display: block;
-            padding: 2px 15px 2px 30px;
-            color: #777;
-            font-size: 11px;
+            padding: 9px 16px 9px 30px;
+            color: #344f41;
+            font-size: 14px;
             font-weight: 600;
+            letter-spacing: normal;
+            text-transform: none;
+        }
+        .navbar-custom .nav .nav-dropdown-menu li a:hover,
+        .navbar-custom .nav .nav-dropdown-menu li a:focus {
+            color: #203d2f;
+            background: #edf3ee;
+        }
+        .navbar-custom .nav .nav-dropdown-menu li a:focus-visible {
+            outline: 2px solid #597661;
+            outline-offset: -2px;
         }
         @media (min-width: 768px) {
             .nav-dropdown {
@@ -89,27 +100,20 @@
                 left: 50%;
                 transform: translateX(-50%);
                 min-width: 190px;
-                padding: 6px 0;
+                padding: 5px;
                 background: #fff;
-                border-radius: 4px;
-                box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+                border: 1px solid #dbe3dd;
+                border-radius: 9px;
+                box-shadow: 0 5px 16px rgba(40, 62, 49, 0.12);
                 z-index: 10;
             }
             .nav-dropdown.is-open .nav-dropdown-menu {
                 display: block;
             }
             .navbar-custom .nav .nav-dropdown-menu li a {
-                display: block;
-                padding: 8px 18px;
-                color: #38473B;
-                font-size: 12px;
-                font-weight: 800;
+                padding: 10px 12px;
+                border-radius: 5px;
                 white-space: nowrap;
-            }
-            .navbar-custom .nav .nav-dropdown-menu li a:hover,
-            .navbar-custom .nav .nav-dropdown-menu li a:focus {
-                color: #6e8b74;
-                background: #f3f6f4;
             }
         }
     </style>

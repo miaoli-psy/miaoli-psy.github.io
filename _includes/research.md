@@ -1,1 +1,1 @@
-<!-- Optional introduction shown above the project cards. Projects live in the _projects/ folder. -->
+In peripheral vision, the same group of objects can look more or less numerous depending on how they are arranged. My research asks how we perceive number and what happens to visual information when several objects look alike.

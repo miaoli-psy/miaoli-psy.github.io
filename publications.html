@@ -12,35 +12,6 @@ header-mask: 0.1
 </div>
 
 <style>
-    .publications-list h1,
-    .publications-list h2 {
-        scroll-margin-top: 78px;
-    }
-
-    .publications-list h1 {
-        margin: 58px 0 28px;
-        padding: 14px 18px;
-        color: #526d59;
-        background: linear-gradient(105deg, #e7efe9 0%, #f7faf8 72%);
-        border-left: 5px solid #6e8b74;
-        border-radius: 0 10px 10px 0;
-        box-shadow: 0 7px 18px rgba(67, 91, 73, 0.10);
-        letter-spacing: 0.01em;
-    }
-
-    .publications-list h2 {
-        margin: 42px 0 22px;
-        padding: 9px 14px;
-        color: #5e7664;
-        background: linear-gradient(90deg, rgba(110, 139, 116, 0.14), rgba(110, 139, 116, 0.03));
-        border-radius: 7px;
-        box-shadow: 0 3px 10px rgba(67, 91, 73, 0.06);
-    }
-
-    .publications-list h2::before {
-        display: none;
-    }
-
     .publication-anchor {
         display: block;
         position: relative;
@@ -48,27 +19,10 @@ header-mask: 0.1
         visibility: hidden;
     }
 
-    #conference-abstracts ~ p {
+    .publications-list p:not(.author-note) {
         margin: 22px 0;
-        padding-left: 1.25em;
-        text-indent: -1.25em;
-    }
-
-    @media (max-width: 768px) {
-        .publications-list h1 {
-            margin-top: 46px;
-            padding: 12px 14px;
-            font-size: 26px;
-        }
-
-        .publications-list h2 {
-            margin-top: 34px;
-            padding: 8px 12px;
-        }
-
-        #conference-abstracts ~ p {
-            padding-left: 0.85em;
-            text-indent: -0.85em;
-        }
+        padding-inline-start: 1em;
+        text-indent: -1em;
+        overflow-wrap: anywhere;
     }
 </style>

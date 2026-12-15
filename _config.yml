@@ -3,7 +3,7 @@ title: Miao Li
 SEOTitle: Miao Li | Li L-Miao
 header-img: img/bg.png
 email: chuoli223@hotmail.com
-description: "Miao Li's academic website: research, publications, and blog."
+description: "Research and publications by Miao Li."
 keyword: "Miao Li, visual perception, vision science, numerosity, visual crowding, redundancy masking"
 url: "https://miaoli-psy.github.io"
 baseurl: ""
@@ -19,7 +19,6 @@ nav:
       - { title: Papers, url: /publications/#papers }
       - { title: Conference abstracts, url: /publications/#conference-abstracts }
   - { title: Research, url: /research/ }
-  - { title: Blog, url: /archive/ }
 
 # Research projects: one file per project in _projects/
 collections:
@@ -35,6 +34,9 @@ researchgate_username: Li-L-Miao
 
 # Private visitor analytics (dashboard: https://miaoli.goatcounter.com)
 goatcounter_code: miaoli
+
+# Public vote endpoint for the T animation. Local Jekyll previews use /api/t-poll.
+t_poll_endpoint: "https://miaoli-t-poll.miaoli-psy-github-io.workers.dev/api/t-poll"
 
 # Build settings
 highlighter: rouge

@@ -1,0 +1,12 @@
+<div id="t-poll" aria-labelledby="t-poll-question" data-endpoint="{{ site.t_poll_endpoint | escape }}" hidden>
+  <strong id="t-poll-question">Had fun? Choose your answer below.</strong>
+  <div class="t-poll-choices" role="group" aria-labelledby="t-poll-question">
+    <button type="button" value="1T">1</button>
+    <button type="button" value="2T">2</button>
+    <button type="button" value="3T">3</button>
+    <button type="button" value="Others">I cannot do the task.</button>
+  </div>
+  <div class="t-poll-status" role="status"></div>
+  <div class="t-poll-results"></div>
+</div>
+<script defer src="{{ '/js/t-poll.js' | relative_url }}"></script>
