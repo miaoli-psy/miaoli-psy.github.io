@@ -23,13 +23,13 @@ Collaborator: Wolf Harmening.
 ## Education
 
 **Joint Ph.D. in Cognitive Psychology and Educational Psychology**<br>
-October 2018–March 2023<br>
-[Bilge Sayim](https://appearancelab.org/members/01_bilge-sayim.html) supervised my doctoral work in Cognitive Psychology at [Université de Lille](https://www.univ-lille.fr/), and [Bert Reynvoet](https://www.kuleuven.be/wieiswie/nl/person/00047096) supervised my work in Educational Psychology at [KU Leuven Kulak](https://kulak.kuleuven.be/).<br>
-Thesis: *Spatial numbers: How visual crowding and redundancy masking modulate numerosity perception*
+October 2018–March 2023 · [Université de Lille](https://www.univ-lille.fr/) and [KU Leuven Kulak](https://kulak.kuleuven.be/)<br>
+My doctoral research was jointly supervised by [Bilge Sayim](https://appearancelab.org/members/01_bilge-sayim.html) and [Bert Reynvoet](https://www.kuleuven.be/wieiswie/nl/person/00047096).<br>
+Doctoral thesis: [*Spatial numbers: How visual crowding and redundancy masking modulate numerosity perception*](https://theses.hal.science/tel-04378891/)
 
 **Research Master in Cognitive Neuropsychology**<br>
 September 2016–July 2018 · Vrije Universiteit Amsterdam, the Netherlands
 
-**B.Sc. in Psychology and B.A. in History**<br>
+**B.Sc. in Psychology**<br>
 September 2012–June 2016 · Central China Normal University, China
 

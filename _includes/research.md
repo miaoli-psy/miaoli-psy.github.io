@@ -1,1 +1,1 @@
-In peripheral vision, the same group of objects can look more or less numerous depending on how they are arranged. My research asks how we perceive number and what happens to visual information when several objects look alike.
+How does the brain represent the visual world? I investigate spatial vision and information compression, with a focus on peripheral vision. Here are the projects I am working on.
