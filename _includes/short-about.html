@@ -6,11 +6,9 @@
     {% endif %}
     <div class="sidebar-profile-details">
       {% if site.email %}
-      <p class="sidebar-profile-contact"><a href="mailto:{{ site.email }}"><i class="fa fa-envelope-o" aria-hidden="true"></i> {{ site.email | replace: '@', '[at]' }}</a></p>
+      <p class="sidebar-profile-contact"><a href="mailto:{{ site.email }}" target="_self"><i class="fa fa-envelope-o" aria-hidden="true"></i> {{ site.email | replace: '@', '[at]' }}</a></p>
       {% endif %}
     </div>
-    <!-- SNS Link -->
-    {% include sns-links.html %}
   </div>
 </section>
 

@@ -6,7 +6,7 @@ I am a postdoctoral researcher at the École Normale Supérieure (ENS) in Paris,
 ## Research Positions
 {: #academic-career}
 
-**Postdoctoral Researcher, [École Normale Supérieure](https://www.ens.psl.eu/) and CNRS**<br>
+**Postdoctoral Researcher, [École Normale Supérieure](https://www.ens.psl.eu/) and Centre national de la recherche scientifique (CNRS)**<br>
 March 2025–present · Paris, France<br>
 At [LSCP](https://lscp.dec.ens.fr/en), I work with [Bilge Sayim](https://appearancelab.org/members/01_bilge-sayim.html) to study how the visual system compresses information. We explore how this compression shapes numerosity perception and how it relates to redundancy masking, a phenomenon in which repeated objects can appear fewer in number.
 

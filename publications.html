@@ -7,11 +7,29 @@ header-mask: 0.1
 ---
 
 <div class="post-container publications-list">
+    <ul class="list-inline" aria-label="Publication profiles">
+        {% if site.google_scholar_url %}
+        <li><a href="{{ site.google_scholar_url | escape }}">Google Scholar</a></li>
+        {% endif %}
+        {% if site.researchgate_username %}
+        <li><a href="https://www.researchgate.net/profile/{{ site.researchgate_username | escape }}">ResearchGate</a></li>
+        {% endif %}
+    </ul>
+    <p class="author-note">Please cite my work as <span class="citation-name">Li L-Miao</span> — <strong class="citation-name">L-Miao, L.</strong> in references and <strong class="citation-name">L-Miao et al.</strong> in text.</p>
     {% capture publications %}{% include publications.md %}{% endcapture %}
     {{ publications | markdownify }}
 </div>
 
 <style>
+    .publications-list .paper-links a {
+        font: inherit;
+        text-decoration: underline;
+    }
+
+    .citation-name {
+        white-space: nowrap;
+    }
+
     .publication-anchor {
         display: block;
         position: relative;

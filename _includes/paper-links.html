@@ -1,0 +1,6 @@
+<span class="paper-links">
+  <a href="{{ include.publisher | escape }}">Publisher version</a>
+  {%- if include.download %}
+  &middot; <a href="{{ include.download | escape }}">Download accepted version</a>
+  {%- endif %}
+</span>

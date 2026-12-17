@@ -7,31 +7,37 @@
 ## 2026
 {: #papers-2026 .publication-year}
 
-**L-Miao, L.**<sup>&#42;</sup>, Reynvoet, B., & Sayim, B. (2026). **Spatial anisotropy in small numerosity perception in peripheral vision.** *i-Perception*, 17(6), 1–16. <https://doi.org/10.1177/20416695261511279><br>
-[**Early Career Best Paper Prize**](https://journals.sagepub.com/page/ipe/collections/early%20career)
+**L-Miao, L.**<sup>&#42;</sup>, Reynvoet, B., & Sayim, B. (2026). **Spatial anisotropy in small numerosity perception in peripheral vision.** *i-Perception*, 17(6), 1–16. DOI 10.1177/20416695261511279 [**Early Career Best Paper Prize**](https://journals.sagepub.com/page/ipe/collections/early%20career)
+{% include paper-links.html publisher="https://journals.sagepub.com/doi/10.1177/20416695261511279" download="https://hal.science/hal-05876370/document" %}<br>
 
 
 
-**L-Miao, L.**<sup>&#42;</sup>, Dandan, Y. R., Chen, C., Reynvoet, B., & Sayim, B. (2026). **Information compression trumps accuracy when viewing groups of faces.** *Consciousness and Cognition*, 143, 104088. https://doi.org/10.1016/j.concog.2026.104088. [Download Accepted Manuscript](https://www.researchgate.net/publication/408420338_Information_compression_trumps_accuracy_when_viewing_groups_of_faces)
 
-Dandan, Y. R., **L-Miao, L.,** & Sayim, B.<sup>&#42;</sup> (2026). **Spatial anisotropy in crowding and ensemble perception.** *Journal of Vision*, 26(7), 15-15. https://doi.org/10.1167/jov.26.7.15 [Download](https://jov.arvojournals.org/article.aspx?articleid=2818380)
+**L-Miao, L.**<sup>&#42;</sup>, Dandan, Y. R., Chen, C., Reynvoet, B., & Sayim, B. (2026). **Information compression trumps accuracy when viewing groups of faces.** *Consciousness and Cognition*, 143, 104088. DOI 10.1016/j.concog.2026.104088
+{% include paper-links.html publisher="https://www.sciencedirect.com/science/article/pii/S1053810026000966" download="https://www.researchgate.net/profile/Li-L-Miao/publication/408420338_Information_compression_trumps_accuracy_when_viewing_groups_of_faces/links/6a79e6f61420f01a51fe6eca/Information-compression-trumps-accuracy-when-viewing-groups-of-faces.pdf" %}
+
+Dandan, Y. R., **L-Miao, L.,** & Sayim, B.<sup>&#42;</sup> (2026). **Spatial anisotropy in crowding and ensemble perception.** *Journal of Vision*, 26(7), 15-15. DOI 10.1167/jov.26.7.15
+{% include paper-links.html publisher="https://jov.arvojournals.org/article.aspx?articleid=2818380" %}
 
 
 ## 2024
 {: #papers-2024 .publication-year}
 
-**L-Miao, L.**<sup>&#42;</sup>,  Reynvoet, B., & Sayim, B. (2024). **The radial–tangential anisotropy of numerosity perception.** *Journal of Vision*, 24(7), 15-15. https://doi.org/10.1167/jov.24.7.15 [Download](https://jov.arvojournals.org/article.aspx?articleid=2800609)
+**L-Miao, L.**<sup>&#42;</sup>,  Reynvoet, B., & Sayim, B. (2024). **The radial–tangential anisotropy of numerosity perception.** *Journal of Vision*, 24(7), 15-15. DOI 10.1167/jov.24.7.15
+{% include paper-links.html publisher="https://jov.arvojournals.org/article.aspx?articleid=2800609" %}
 
 ## 2022
 {: #papers-2022 .publication-year}
 
-**L-Miao, L.**<sup>&#42;</sup>, Reynvoet, B., & Sayim, B. (2022). **Anisotropic representations of visual space modulate visual numerosity estimation.** *Vision Research*, 201, 108130. [View online](https://www.sciencedirect.com/science/article/abs/pii/S0042698922001365) [Download Accepted Manuscript](https://osf.io/urg3j/)
+**L-Miao, L.**<sup>&#42;</sup>, Reynvoet, B., & Sayim, B. (2022). **Anisotropic representations of visual space modulate visual numerosity estimation.** *Vision Research*, 201, 108130. DOI 10.1016/j.visres.2022.108130
+{% include paper-links.html publisher="https://www.sciencedirect.com/science/article/abs/pii/S0042698922001365" download="https://lirias.kuleuven.be/retrieve/f72c02b6-5084-463c-bc3d-a974ea265f8f" %}
 
 
 ## 2019
 {: #papers-2019 .publication-year}
 
-Woodley of Menie, M. A., te Nijenhuis, J., Shibaev, V., **Li, M.,** & Smit, J. (2019). **Are the effects of lead exposure linked to the g factor? A meta-analysis.** *Personality and Individual Differences*, 137, 184–191. https://doi.org/10.1016/j.paid.2018.09.005
+Woodley of Menie, M. A., te Nijenhuis, J., Shibaev, V., **Li, M.,** & Smit, J. (2019). **Are the effects of lead exposure linked to the g factor? A meta-analysis.** *Personality and Individual Differences*, 137, 184–191. DOI 10.1016/j.paid.2018.09.005
+{% include paper-links.html publisher="https://www.sciencedirect.com/science/article/pii/S0191886918304811" download="https://gwern.net/doc/iq/2019-woodley.pdf" %}
 
 
 # Manuscripts in Preparation and Preprints
@@ -60,7 +66,7 @@ Turkmen, Y. E.<sup>#</sup>, **L-Miao, L.<sup>#</sup>,** Hansmann-Roth, S., Harme
 
 Turkmen, Y. E., **L-Miao, L.,** Harmening, W., & Sayim, B. (2026). **Beyond visual resolution: Redundancy masking as a limiting factor of foveal vision.** 48th European Conference on Visual Perception (ECVP), Bournemouth, UK.
 
-Sayim, B., Reynvoet, B., & **L-Miao, L.** (2026). **Anisotropy of small-number enumeration in peripheral vision.** 48th European Conference on Visual Perception (ECVP), Bournemouth, UK. [Talk]
+Sayim, B., Reynvoet, B., & **L-Miao, L.** (2026). **Anisotropy of small-number enumeration in peripheral vision.** 48th European Conference on Visual Perception (ECVP), Bournemouth, UK.
 
 Sayim, B., Öztaş, D. N., **L-Miao, L.,** & Alp, N. (2026). **Feature enhancement in peripheral vision explained by redundancy masking, density perception and the compression of visual space.** In Proceedings of the 2026 GDR Vision Forum.
 

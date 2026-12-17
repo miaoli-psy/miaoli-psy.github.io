@@ -2,7 +2,7 @@
 title: Miao Li
 SEOTitle: Miao Li | Li L-Miao
 header-img: img/bg.png
-email: chuoli223@hotmail.com
+email: miaolipsy@hotmail.com
 description: "Research and publications by Miao Li."
 keyword: "Miao Li, visual perception, vision science, numerosity, visual crowding, redundancy masking"
 url: "https://miaoli-psy.github.io"
@@ -25,11 +25,10 @@ collections:
   projects:
     output: false
 
-# Social links (shown in sidebar and footer)
+# Social links shown in the footer
 RSS: false
 github_username: miaoli-psy
-twitter_username: miaolipsy
-linkedin_username: miaolipsy
+google_scholar_url: "https://scholar.google.com/citations?user=8vSNbN8AAAAJ&hl=en"
 researchgate_username: Li-L-Miao
 
 # Private visitor analytics (dashboard: https://miaoli.goatcounter.com)

@@ -10,6 +10,6 @@ Show someone three clearly separated letter Ts in peripheral vision and they may
 
 {% include t-poll.html %}
 
-In our experiments, we have observed a similar effect with faces. People sometimes report two faces when three were presented.
+We have observed [redundancy masking with faces](https://doi.org/10.1016/j.concog.2026.104088).
 
-With repeated bars, we found that people who saw fewer bars could judge their width [more accurately](https://doi.org/10.64898/2026.09.07.749904). We are also studying this effect with [EEG and frequency tagging](https://doi.org/10.1101/2025.05.30.657088). Even when a participant does not report one of the objects, we can still detect a neural response to it.
+Using repeated bars as stimuli, we found that redundancy masking goes hand in hand with [accurate feature perception](https://doi.org/10.64898/2026.09.07.749904). We are also studying this effect with [EEG and frequency tagging](https://doi.org/10.1101/2025.05.30.657088). 
