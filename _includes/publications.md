@@ -20,7 +20,7 @@ Dandan, Y. R., **L-Miao, L.,** & Sayim, B.<sup>&#42;</sup> (2026). **Spatial ani
 {% include paper-links.html publisher="https://jov.arvojournals.org/article.aspx?articleid=2818380" %}
 
 
-Öztaş, D. N.<sup>#</sup>, **L-Miao, L.**<sup>#</sup>, Sayim, B., & Alp, N. (2025). **Redundancy masking and the compression of information in the brain.** *Communications Biology*  (accepted)
+Öztaş, D. N.<sup>#</sup>, **L-Miao, L.**<sup>#</sup>, Sayim, B., & Alp, N. (2025). **Integration rather than suppression in human visual information compression.** *Communications Biology*  (accepted)
 
 ## 2024
 {: #papers-2024 .publication-year}
