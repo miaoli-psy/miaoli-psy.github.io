@@ -20,6 +20,8 @@ Dandan, Y. R., **L-Miao, L.,** & Sayim, B.<sup>&#42;</sup> (2026). **Spatial ani
 {% include paper-links.html publisher="https://jov.arvojournals.org/article.aspx?articleid=2818380" %}
 
 
+Öztaş, D. N.<sup>#</sup>, **L-Miao, L.**<sup>#</sup>, Sayim, B., & Alp, N. (2025). **Redundancy masking and the compression of information in the brain.** *Communications Biology*  (accepted)
+
 ## 2024
 {: #papers-2024 .publication-year}
 
@@ -45,7 +47,7 @@ Woodley of Menie, M. A., te Nijenhuis, J., Shibaev, V., **Li, M.,** & Smit, J. (
 
 **L-Miao, L.,** Hansmann-Roth, S., Harmening, W., & Sayim, B. (in prep). **Contour integration impairs feature perception**.
 
-Turkmen, Y. E.<sup>#</sup>, **L-Miao, L.<sup>#</sup>,** Hansmann-Roth, S., Harmening, W. M., & Sayim, B. (in prep). **Beyond spatial resolution: Redundancy masking limits foveal vision**.
+Turkmen, Y. E., **L-Miao, L.,** Hansmann-Roth, S., Harmening, W., & Sayim, B. (in prep). **Beyond spatial resolution: Redundancy masking limits foveal vision**.
 
 **L-Miao, L.<sup>#</sup>,** Öztaş, D. N.<sup>#</sup>, Alp, N., & Sayim, B. (2026). **Compression of redundant visual information improves feature discrimination in human vision.** bioRxiv, 2026.2009.2007.749904. <https://doi.org/10.64898/2026.09.07.749904>
 
@@ -75,7 +77,7 @@ Turkmen, Y. E., **L-Miao, L.,** & Sayim, B. (2026). **Disentangling redundancy m
 
 ## 2025
 
-**L-Miao, L.,** Hansmann-Roth, S., Harmening, W. M., & Sayim, B. (2025). **Pooling models fail with optimal stimuli to reveal orientation averaging.** GDR Vision Forum, Louvain-la-Neuve, Belgium. [Talk]
+**L-Miao, L.,** Hansmann-Roth, S., Harmening, W., & Sayim, B. (2025). **Pooling models fail with optimal stimuli to reveal orientation averaging.** GDR Vision Forum, Louvain-la-Neuve, Belgium. [Talk]
 
 Öztaş, D. N., Alp, N., **L-Miao, L.,** & Sayim, B. (2025, June 1). **Neural correlates of redundancy masking.** International Symposium on Brain and Cognitive Science (ISBCS) 2025, Istanbul, Turkey. [Poster]
 
@@ -86,7 +88,7 @@ Alp, N., Öztaş, D. N., **L-Miao, L.,** & Sayim, B. (2025, February 7). **Neura
 ## 2024
 
 
-**L-Miao, L.,** Hansmann-Roth, S., Harmening, W. M., & Sayim, B. (2024). **No pooling, no averaging: How varying the number of identical Gabors modulates orientation discrimination in the periphery.** Vision Sciences Society Annual Meeting, St. Pete Beach, USA, May 2024.
+**L-Miao, L.,** Hansmann-Roth, S., Harmening, W., & Sayim, B. (2024). **No pooling, no averaging: How varying the number of identical Gabors modulates orientation discrimination in the periphery.** Vision Sciences Society Annual Meeting, St. Pete Beach, USA, May 2024.
 
 **L-Miao, L.,** Öztaş, D. N., Alp, N., & Sayim, B. (2024). **Redundancy masking and the limits of conscious vision.** European Society for Philosophy and Psychology (ESPP 2024), Grenoble, France. [Talk]
 
