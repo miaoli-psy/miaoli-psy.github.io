@@ -16,11 +16,13 @@
 **L-Miao, L.**<sup>&#42;</sup>, Dandan, Y. R., Chen, C., Reynvoet, B., & Sayim, B. (2026). **Information compression trumps accuracy when viewing groups of faces.** *Consciousness and Cognition*, 143, 104088. DOI 10.1016/j.concog.2026.104088
 {% include paper-links.html publisher="https://www.sciencedirect.com/science/article/pii/S1053810026000966" download="https://www.researchgate.net/profile/Li-L-Miao/publication/408420338_Information_compression_trumps_accuracy_when_viewing_groups_of_faces/links/6a79e6f61420f01a51fe6eca/Information-compression-trumps-accuracy-when-viewing-groups-of-faces.pdf" %}
 
+Öztaş, D. N.<sup>#</sup>, **L-Miao, L.**<sup>#</sup>, Sayim, B., & Alp, N. (2025). **Integration rather than suppression in human visual information compression.** *Communications Biology*  (accepted)
+
 Dandan, Y. R., **L-Miao, L.,** & Sayim, B.<sup>&#42;</sup> (2026). **Spatial anisotropy in crowding and ensemble perception.** *Journal of Vision*, 26(7), 15-15. DOI 10.1167/jov.26.7.15
 {% include paper-links.html publisher="https://jov.arvojournals.org/article.aspx?articleid=2818380" %}
 
 
-Öztaş, D. N.<sup>#</sup>, **L-Miao, L.**<sup>#</sup>, Sayim, B., & Alp, N. (2025). **Integration rather than suppression in human visual information compression.** *Communications Biology*  (accepted)
+
 
 ## 2024
 {: #papers-2024 .publication-year}
