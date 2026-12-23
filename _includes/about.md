@@ -23,10 +23,11 @@ Collaborator: Wolf Harmening.
 
 **Supervision**
 
-- Lilie Gaillard — First-year master's internship (M1), *Redundancy masking in perception and action* (2025).
-- Bilge Kumdakci — Second-year master's internship (M2), *Exploring visual characteristics and appearance of rod afterimages* (2025).
 - Mathilde Bouchet — Master's thesis, *Specificities of visual crowding in numerical estimation in dyslexic and non-dyslexic readers* (2019).
 - Marie-Alix Dessouli — Master's thesis (2019).
+- Yannis Lovera — Master's thesis, *Redundancy masking in a dot-positioning task* (2025).
+- Bilge Kumdakci — Master's thesis, *Exploring visual characteristics and appearance of rod afterimages* (2025).
+- Lilie Gaillard — M1 internship, *Redundancy masking in perception and action* (2025).
 
 ## Education
 
@@ -35,11 +36,11 @@ October 2018–March 2023 · [Université de Lille](https://www.univ-lille.fr/) 
 My doctoral research was jointly supervised by [Bilge Sayim](https://appearancelab.org/members/01_bilge-sayim.html) and [Bert Reynvoet](https://www.kuleuven.be/wieiswie/nl/person/00047096).<br>
 Doctoral thesis: [*Spatial numbers: How visual crowding and redundancy masking modulate numerosity perception*](https://theses.hal.science/tel-04378891/)
 
-**Research Master in Cognitive Neuropsychology**<br>
+**M.Sc. in Cognitive Neuropsychology (Research Master)**<br>
 September 2016–July 2018 · Vrije Universiteit Amsterdam, the Netherlands<br>
 My first-year research project with [Erik van der Burg](https://research.vu.nl/en/persons/erik-van-der-burg/) focused on visual crowding. For my master's thesis, I studied temporal anticipation with [Sander Los](https://research.vu.nl/en/persons/sander-los/).
 
 **B.Sc. in Psychology**<br>
 September 2012–June 2016 · Central China Normal University, China<br>
-I worked on projects examining psychological representations of power [Prof. Xianfeng Ding](https://psych.ccnu.edu.cn/info/1316/13510.htm)).
+I worked on projects examining psychological representations of power (supervisor: [Prof. Xianfeng Ding](https://psych.ccnu.edu.cn/info/1316/13510.htm)).
 
