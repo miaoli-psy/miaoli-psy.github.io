@@ -21,7 +21,7 @@ March 2023–July 2024 · France <br>
 I worked with Bilge Sayim on visual crowding and used psychophysics to investigate why repeated objects can appear fewer in number.<br>
 Collaborator: Wolf Harmening.
 
-**Student Supervision and Co-supervision**
+**Supervision**
 
 - Lilie Gaillard — First-year master's internship (M1), *Redundancy masking in perception and action* (2025).
 - Bilge Kumdakci — Second-year master's internship (M2), *Exploring visual characteristics and appearance of rod afterimages* (2025).
